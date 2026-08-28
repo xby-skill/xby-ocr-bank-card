@@ -1,0 +1,40 @@
+{
+  "name": "xby-ocr-bank-card",
+  "version": "1.0.0",
+  "description": "识别银行卡号、发卡银行和卡类型，使用 Luhn 算法校验卡号有效性。",
+  "keywords": [
+    "xby-ocr-bank-card",
+    "xby",
+    "ocr",
+    "bank",
+    "card",
+    "银行卡",
+    "识别",
+    "OCR"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-ocr-bank-card.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-ocr-bank-card/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
